@@ -1,1 +1,1 @@
-Welcome to the esk-modpack wiki!
+Welcome, sea kitten muncher.
