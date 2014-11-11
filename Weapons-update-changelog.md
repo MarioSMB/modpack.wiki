@@ -3,9 +3,9 @@ Some have requested it, so here it is; a list of the main changes of the new wea
 Major changes (changes noticeable in-game and in config):  
 - Some core weapons have been renamed, the new names can be seen here: [http://dl.smbclan.net/docs/wname_changes.txt](http://dl.smbclan.net/docs/wname_changes.txt)  
 - Laser gauntlet and electro lightning gun hidden features removed  
-- New system for handling weapon cvars has been added, which makes generating custom weapon configs possible from within the game  
-- New weapon Arc (lightning gun) has been added. Primary attack shoots a beam of electricity for a medium distance, heals teammates. Secondary burst is planned, not currently implemented. While Arc is not disabled, it does not appear on any maps currently  
-- New weapon Shockwave has been added. This weapon is experimental and based on Samual's old blaster concept. It is disabled by default  
+- New system for handling weapon cvars, which makes generating custom weapon configs possible from within the game  
+- New weapon: Arc (lightning gun). Primary attack shoots a beam of electricity for a medium distance, heals teammates. Secondary burst is planned, not currently implemented. While Arc is not disabled, it does not appear on any maps currently  
+- New weapon: Shockwave. This weapon is experimental and based on Samual's old blaster concept. It is disabled by default  
 - Partially fixed thrown weapons glitching around  
 - Electro secondary balls can now be triggered midair (midair combos)  
 
