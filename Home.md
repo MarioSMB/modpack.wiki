@@ -1,1 +1,1 @@
-Welcome, sea kitten muncher.
+Welcome to the SMB mod pack wiki! New pages will be added here eventually.
