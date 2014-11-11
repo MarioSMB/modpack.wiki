@@ -1,6 +1,5 @@
 Recently, some major changes to the weapons system were added, replacing a lot of cvars and stuff.
 This will break your current server config and custom balances, but fear not!
-
 Here is a guide to update your server to the latest mod (and soon 0.8):
 
 1.) Run the regular update steps to bring your mod up to the latest game-breaking features
