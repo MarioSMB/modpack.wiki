@@ -17,6 +17,3 @@ MinstaNex (now known as Vaporizer) laser modification cvars (g_balance_laser_pri
 5.) Ensure your changes worked (if some things are still broken, make sure you have the latest zzz-misc package, and that you didn't miss any old cvars. You can open bal-wep-xonotic.cfg to find cvars that may have changed
 
 6.) Done! Congratulations, you are now running the latest and greatest Xonotic mod!
-
-
-If you have any questions or problems, don't be afraid to ask us on IRC at [http://webchat.quakenet.org/?channels=smb](http://webchat.quakenet.org/?channels=smb)
