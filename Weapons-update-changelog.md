@@ -12,7 +12,7 @@ Major changes (changes noticeable in-game and in config):
 
 Some minor (developer) changes:  
 - Cleaned up and organised weapon code, weapon specific stuff is now in weapons folder in each VM  
-- New ammo type added (plasma), this will replace cells for some weapons  
+- New ammo type: plasma. It will replace cells for some weapons eventually, currently not used anywhere except HUD  
 - Proper handling of Vaporizer (MinstaNex) secondary, uses its own force cvar  
 
 
