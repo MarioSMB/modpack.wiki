@@ -20,4 +20,7 @@ Known issues:
 - Tuba makes no sound  
 - Arc healing is overpowered  
 - Arc secondary does nothing (suggestion by Mirio: temporarily use zoom)  
-- Unknown spectator and weaponreplace bugs (further information will be available later)
+- Unknown spectator and weaponreplace bugs (further information will be available later)  
+
+If you're a server owner looking to update your server to the latest and greatest weapon updates, please read this guide on updating:  
+https://github.com/MarioSMB/esk-modpack/wiki/(GUIDE)-Important-note-about-recent-updates
