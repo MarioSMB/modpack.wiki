@@ -4,7 +4,7 @@ Here is a guide to update your server to the latest mod (and soon 0.8):
 
 1.) Run the regular update steps to bring your mod up to the latest game-breaking features
 
-2.) If you're running custom balance configs, you will need to do a lot of manual labour to get them up to standards.
+2.) If you're running custom weapon balance configs, you will need to do a lot of manual labour to get them up to standards.
     Here is a copy of the new Xonotic balance files, apply your cvar changes to these: [http://dl.smbclan.net/docs/balance-xonotic.zip](http://dl.smbclan.net/docs/balance-xonotic.zip)
 
 3.) Some weapon cvars in your server config are no longer valid. MinstaNex (now known as Vaporizer) laser modification cvars (g_balance_laser_primary_force_zscale) are no longer required, and if you wish to increase the vaporizer's laser force more than default, use g_balance_vaporizer_secondary_force
