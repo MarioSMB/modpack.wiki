@@ -17,7 +17,7 @@ Notable changes
 - Scoreboard shows only weapons available
 - 4 team CTF; yellow and pink maps can be added to maps, players can bring any flag to their base (this becomes inverted in reverse mode, they must take theirs to any base)
 - Support for oneflag CTF variation (players must take the white/neutral flag to the enemy base to score)
-- Hats! (g_hats)
+- Hats! (g_hats), client can change hate with cl_magical_hax cvar, and hide all hats with cl_nohats
 - New gamemode: Jailbreak; kill enemies to send them to jail, capture control points to free teammates from jail ("jailbreak" them), CTF maps work well but need edits
 - New gamemode: Conquest; teams must capture the enemy control points to limit their spawnpoints available until they have none left, works on Domination and Onslaught maps
 - Manual CTF flag returning, players must carry their flag back to base (in reverse mode, they must take enemy flag back to its base) (g_ctf_flag_return)
