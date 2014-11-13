@@ -2,6 +2,7 @@ Changelog for the SMB mod pack
 ==============================
 
 Finally, here it is; a full change log of the mod pack!  
+  
 Does not list changes by weapons update, see the dedicated changelog for that in the sidebar  
 A few of the notable features in this mod were rejected from the main Xonotic repos, and so we offer them here in a single source as a "mod" pack
 
