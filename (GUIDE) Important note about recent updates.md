@@ -10,7 +10,8 @@ Here is a guide to update your server to the latest mod (and soon 0.8):
 3.) Some weapon cvars in your server config are no longer valid.  
 MinstaNex (now known as Vaporizer) laser modification cvars (g_balance_laser_primary_force_zscale) are no longer required, and if you wish to increase the vaporizer's laser force more than default, use g_balance_vaporizer_secondary_force  
     Vaporizer's main attack now uses cvars g_balance_vaporizer_primary_* instead of g_balance_vaporizer_*  
-    The cvars for a few weapons will need renaming, too. Here is a list of the weapon names you will need to update in your server config: [http://dl.smbclan.net/docs/wname_changes.txt](http://dl.smbclan.net/docs/wname_changes.txt)
+    The cvars for a few weapons will need renaming, too. Here is a list of the weapon names you will need to update in your server config: [http://dl.smbclan.net/docs/wname_changes.txt](http://dl.smbclan.net/docs/wname_changes.txt)  
+Weapon start and weapon replacing cvars have also changed: g_balance_wepname_weaponstart and g_balance_wepname_weaponreplace
 
 4.) Do a full restart of your server (quit the game server then reopen it)
 
