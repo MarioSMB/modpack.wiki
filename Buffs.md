@@ -33,7 +33,7 @@ Listed below is each of their abilities;
 **Vengeance**  
 - Carrier takes 10% more damage  
 - Carrier deals 10% less damage  
-+ Enemy shooting carrier is dealt 60% of the damage, damage dealt to carrier is not reduced  
++ 60% of damage dealt to carrier is also dealt to attacker  
   
 **Bash**
 + Increases knockback/force to enemies by 200%  
