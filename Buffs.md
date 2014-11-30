@@ -31,9 +31,9 @@ Listed below is each of their abilities;
 + Decreases health rot rate by 80%  
   
 **Vengeance**  
-- Increases carrier's taken damage by 10%  
-- Reduces carrier's dealt damage by 10%  
-+ Deals 60% of carrier's taken damage to the attacker (target still takes full damage)  
+- Carrier takes 10% more damage  
+- Carrier deals 10% less damage  
++ Enemy shooting carrier is dealt 60% of the damage, damage dealt to carrier is not reduced  
   
 **Bash**
 + Increases knockback/force to enemies by 200%  
