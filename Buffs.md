@@ -28,7 +28,7 @@ Listed below is each of their abilities;
   
 **Medic**  
 + Increased regeneration power, chance to survive a fatal hit  
-+ Disables health rotting  
++ Decreases health rot rate by 80%  
   
 **Vengeance**  
 - Increases taken damage by 10%  
