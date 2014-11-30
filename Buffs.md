@@ -31,9 +31,9 @@ Listed below is each of their abilities;
 + Decreases health rot rate by 80%  
   
 **Vengeance**  
-- Increases taken damage by 10%  
-- Reduces dealt damage by 10%  
-+ Deals 60% of taken damage to the attacker (target still takes full damage)  
+- Increases carrier's taken damage by 10%  
+- Reduces carrier's dealt damage by 10%  
++ Deals 60% of carrier's taken damage to the attacker (target still takes full damage)  
   
 **Bash**
 + Increases knockback/force to enemies by 200%  
@@ -59,4 +59,4 @@ Listed below is each of their abilities;
 + Decreases gravity by 70% to give the illusion of flying (true flight is not antilagged, so it was not used here)  
   
 **Invisible**  
-+ Decreases player transparency/alpha by 60%
++ Carrier becomes almost (40%) invisible  
