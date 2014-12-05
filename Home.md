@@ -1,1 +1,1 @@
-Welcome to the SMB mod pack wiki! New pages will be added here eventually.
+The SMB wiki has been moved to [http://smbclan.net/wiki](http://smbclan.net/wiki)
