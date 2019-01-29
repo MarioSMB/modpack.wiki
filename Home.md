@@ -1,1 +1,1 @@
-The SMB wiki has been moved to [http://smbclan.net/wiki](http://smbclan.net/wiki)
+Welcome to the currently blank wiki!
