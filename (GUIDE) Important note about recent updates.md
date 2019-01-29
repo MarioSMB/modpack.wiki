@@ -1,1 +1,0 @@
-The guide has been moved to [the SMB wiki](http://smbclan.net/wiki/Important_notice_to_server_owners_running_the_SMB_mod_pack)
