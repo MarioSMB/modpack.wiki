@@ -1,1 +1,1 @@
-Changelog for the SMB modpack can now be found [here](http://smbclan.net/wiki/Changelog_for_the_mod_pack)
+Changelog for the SMB modpack can now be found [here](https://github.com/MarioSMB/modpack/blob/master/FEATURES.md)
