@@ -1,1 +1,0 @@
-Guide has been moved to [the SMB wiki](http://smbclan.net/wiki/Note_to_MinstaGib_server_owners)
