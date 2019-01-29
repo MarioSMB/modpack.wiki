@@ -1,1 +1,0 @@
-Changelog for the weapon updates can be found [here](http://smbclan.net/wiki/Changelog_for_weapon_updates)
