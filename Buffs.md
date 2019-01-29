@@ -1,1 +1,0 @@
-This page has been moved to [the SMB wiki](http://smbclan.net/wiki/Buffs)
