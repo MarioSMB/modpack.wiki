@@ -1,1 +1,0 @@
-If you have any questions or problems, don't be afraid to ask us on IRC at [http://webchat.quakenet.org/?channels=smb](http://webchat.quakenet.org/?channels=smb)
